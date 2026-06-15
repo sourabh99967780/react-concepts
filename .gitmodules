@@ -1,0 +1,9 @@
+[submodule "react-theme-switcher"]
+	path = react-theme-switcher
+	url = https://github.com/sourabh99967780/react-theme-switcher
+[submodule "context-api-todo"]
+	path = context-api-todo
+	url = https://github.com/sourabh99967780/context-api-todo
+[submodule "redux-todo"]
+	path = redux-todo
+	url = https://github.com/sourabh99967780/redux-todo
