@@ -7,3 +7,6 @@
 [submodule "redux-todo"]
 	path = redux-todo
 	url = https://github.com/sourabh99967780/redux-todo
+[submodule "passwordGenerator"]
+	path = passwordGenerator
+	url = https://github.com/sourabh99967780/password-generator
